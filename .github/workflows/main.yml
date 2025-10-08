@@ -45,7 +45,7 @@ jobs:
     - name: Startup HTTP Server for pipeline tests
       uses: Eun/http-server-action@v1.0.11
       with:
-        directory: .
+        directory: teton/1.6
         port: 5500
         index-files: |
           ["index.html", "index.htm"]           
